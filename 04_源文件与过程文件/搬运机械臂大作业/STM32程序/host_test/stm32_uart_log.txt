@@ -1,0 +1,8 @@
+[600 ms] HOME q=0.0,90.0,-90.0,-90.0,0.0
+[600 ms] PART DETECTED q=0.0,90.0,-90.0,-90.0,0.0
+[2600 ms] ABOVE PICK q=-29.7,43.4,-53.7,-79.7,-59.7
+[4400 ms] GRASPED q=-29.7,31.0,-63.9,-57.0,-59.7
+[8100 ms] ABOVE PLACE q=80.5,51.0,-43.2,-97.8,-9.5
+[9900 ms] RELEASED q=80.5,46.9,-68.4,-68.5,-9.5
+[13100 ms] HOME q=0.0,90.0,-90.0,-90.0,0.0
+SUMMARY commands=1131 late_ticks=0 max_missing_steps=0 cycle_time_s=12.500

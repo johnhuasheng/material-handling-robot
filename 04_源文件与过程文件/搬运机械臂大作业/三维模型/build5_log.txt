@@ -1,0 +1,16 @@
+搬运机械臂5轴_装配 实体数 159 61s
+搬运机械臂5轴_装配 save: 0
+  上色图: 0
+  线图: 0
+搬运机械臂5轴_爆炸 实体数 159 61s
+搬运机械臂5轴_爆炸 save: 0
+  上色图: 0
+  线图: 0
+ STL base 0
+ STL link1 0
+ STL link2 0
+ STL link3 0
+ STL link4 0
+ STL link5 0
+已恢复 SolidWorks 设置
+exit=0

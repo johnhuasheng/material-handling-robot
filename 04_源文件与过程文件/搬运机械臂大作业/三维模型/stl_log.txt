@@ -1,0 +1,38 @@
+   base  39s
+  STL base_steel     21 实体 -> 0
+  STL base_green     6 实体 -> 0
+  STL base_black     10 实体 -> 0
+  STL base_dark      23 实体 -> 0
+  STL base_pcb       3 实体 -> 0
+  STL base_blue      5 实体 -> 0
+  STL base_red       1 实体 -> 0
+  STL base_yellow    1 实体 -> 0
+   link1 22s
+  STL link1_steel    27 实体 -> 0
+  STL link1_dark     4 实体 -> 0
+  STL link1_alu      2 实体 -> 0
+  STL link1_black    3 实体 -> 0
+  STL link1_green    3 实体 -> 0
+   link2 27s
+  STL link2_steel    19 实体 -> 0
+  STL link2_black    4 实体 -> 0
+  STL link2_alu      3 实体 -> 0
+  STL link2_green    3 实体 -> 0
+  STL link2_dark     4 实体 -> 0
+   link3 20s
+  STL link3_green    3 实体 -> 0
+  STL link3_steel    14 实体 -> 0
+  STL link3_dark     4 实体 -> 0
+  STL link3_alu      1 实体 -> 0
+  STL link3_black    3 实体 -> 0
+   link4 3s
+  STL link4_dark     1 实体 -> 0
+  STL link4_green    1 实体 -> 0
+  STL link4_black    1 实体 -> 0
+   link5 14s
+  STL link5_steel    10 实体 -> 0
+  STL link5_dark     8 实体 -> 0
+  STL link5_green    2 实体 -> 0
+  STL link5_black    3 实体 -> 0
+已恢复 SolidWorks 设置
+exit=0

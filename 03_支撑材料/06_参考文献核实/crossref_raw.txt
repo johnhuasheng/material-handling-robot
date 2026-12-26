@@ -1,0 +1,52 @@
+Crossref API 查询记录 (https://api.crossref.org/works/<DOI>), 查询日期 2026-12-11
+
+[4] DOI 10.12404/j.issn.1671-1815.2302862: Crossref 无记录或查询失败 (HTTP Error 404: Not Found)，已改为在期刊官网核对
+
+[5] DOI 10.3969/j.issn.1005-2895.2024.03.005: Crossref 无记录或查询失败 (HTTP Error 404: Not Found)，已改为在期刊官网核对
+
+[6] DOI 10.3969/j.issn.1672-9722.2024.10.057: Crossref 无记录或查询失败 (HTTP Error 404: Not Found)，已改为在期刊官网核对
+
+[8] DOI 10.7652/xjtuxb201310018: Crossref 无记录或查询失败 (HTTP Error 404: Not Found)，已改为在期刊官网核对
+
+[9] DOI 10.20965/ijat.2015.p0765
+  题名: Kinematics Analysis of a Novel 5-DOF Hybrid Manipulator
+  作者: Guo, Wanjin; ; Li, Ruifeng; Cao, Chuqing; Gao, Yunfeng; ; 
+  刊名/丛书: International Journal of Automation Technology
+  年: 2015  卷: 9  期: 6  页: 765-774
+
+[10] DOI 10.1017/s0263574714000538
+  题名: Analytical inverse kinematics for 5-DOF humanoid manipulator under arbitrarily specified unconstrained orientation of end-effector
+  作者: Shimizu, Masayuki
+  刊名/丛书: Robotica
+  年: 2015  卷: 33  期: 4  页: 747-767
+
+[11] DOI 10.1115/1.4011045
+  题名: A Kinematic Notation for Lower-Pair Mechanisms Based on Matrices
+  作者: Denavit, J.; Hartenberg, R. S.
+  刊名/丛书: Journal of Applied Mechanics
+  年: 1955  卷: 22  期: 2  页: 215-221
+
+[12] DOI 10.1007/978-1-84628-642-1
+  题名: Robotics
+  作者: Siciliano, Bruno; Sciavicco, Lorenzo; Villani, Luigi; Oriolo, Giuseppe
+  刊名/丛书: Advanced Textbooks in Control and Signal Processing
+  年: 2009  卷: None  期: None  页: None
+
+[14] DOI 10.1017/9781316661239
+  题名: Modern Robotics
+  作者: Lynch, Kevin M.; Park, Frank C.
+  刊名/丛书: 
+  年: 2017  卷: None  期: None  页: None
+
+[15] DOI 10.1523/jneurosci.05-07-01688.1985
+  题名: The coordination of arm movements: an experimentally confirmed mathematical model
+  作者: Flash, T; Hogan, N
+  刊名/丛书: The Journal of Neuroscience
+  年: 1985  卷: 5  期: 7  页: 1688-1703
+
+[16] DOI 10.1007/978-3-319-54413-7
+  题名: Robotics, Vision and Control
+  作者: Corke, Peter
+  刊名/丛书: Springer Tracts in Advanced Robotics
+  年: 2017  卷: None  期: None  页: None
+
